@@ -21,3 +21,9 @@ print(lista)
 lista2 = [2,3,6,2,3,1]
 lista2.reverse()
 print(lista2)
+
+redes = ['YouTube', 'Facebook', 'Twitter', 'Whatsapp']
+redes.sort()
+print(redes)
+
+print(redes.len())
